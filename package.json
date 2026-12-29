@@ -1,0 +1,19 @@
+{
+  "name": "portfolio-postgres-api",
+  "version": "1.0.0",
+  "description": "Personal Portfolio Management System - REST API with Node.js, Express and PostgreSQL",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js"
+  },
+  "keywords": [],
+  "author": "Yernar Umirgaliyev",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "pg": "^8.23.1"
+  }
+}
