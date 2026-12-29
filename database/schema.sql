@@ -1,0 +1,9 @@
+-- Creates the profiles table. Run it inside portfolio_db, before seed.sql.
+CREATE TABLE profiles (
+    id SERIAL PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    email VARCHAR(150) UNIQUE NOT NULL,
+    professional_title VARCHAR(100) NOT NULL,
+    bio TEXT,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
